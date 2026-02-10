@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarks - Campus Connect</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+              <img src="../logo/Black and Gold Simple Online Academy Logo.png" alt="Campus Connect Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i>About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html"><i class="fas fa-calendar me-1"></i>Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html"><i class="fas fa-images me-1"></i>Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="feedback.html"><i class="fas fa-comment me-1"></i>Feedback</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-phone me-1"></i>Contact</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link  active position-relative" href="bookmark.html">
+                      <i class="fas fa-bookmark me-1"></i>Bookmarks
+                      <!-- <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" id="bookmarkCount">0</span> -->
+                    </a>
+                  </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Page Header -->
+  <section class="page-header bg-primary text-white py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold" style="margin-top: 20px;">My Bookmarked Events</h1>
+      <p class="lead">Here are your bookmarked events</p>
+    </div>
+  </section>
+
+  <!-- Bookmarked Events -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row" id="bookmarksContainer"></div>
+      <div id="noBookmarks" class="text-center py-5" style="display:none;">
+        <i class="fas fa-bookmark fa-3x text-muted mb-3"></i>
+        <h4>No Bookmarks Yet</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Details Modal -->
+  <div class="modal fade" id="eventModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="eventModalTitle"></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img id="eventModalImage" class="img-fluid mb-3 rounded" alt="">
+          <p id="eventModalDescription"></p>
+          <p><i class="far fa-calendar"></i> <span id="eventModalDate"></span></p>
+          <p><i class="fas fa-map-marker-alt"></i> <span id="eventModalVenue"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+      <!-- Footer -->
+<footer class="modern-footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Logo / About -->
+      <div class="footer-col">
+        <img src="/logo/Black and Gold Simple Online Academy Logo.png" alt="Campus Connect Logo"  <img src="/logo/Black and Gold Simple Online Academy Logo.png" alt="Campus Connect Logo" class="navbar-logo">
+        <p>
+          A modern portal to keep students updated with college events, activities, and campus life. Stay connected with us!
+        </p>
+      </div>
+
+      <!-- Navigation -->
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><i class="fas fa-map-marker-alt me-2"></i>Aptech Clifton (Glass Tower) Location
+            E‑3, 2nd Floor, Glass Tower, Near Teen Talwar, Khayaban‑e‑Iqbal, Clifton, Karachi
+          </li>
+          <li><i class="fas fa-phone me-2"></i>+92 300 1234567</li>
+          <li><i class="fas fa-envelope me-2"></i>info@campusconnect.com</li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="footer-col">
+        <h5>Follow Us</h5>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/share/1KVgdcBqTR/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://x.com/AptechClifton"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com/aptech_clifton_center?utm_source=ig_web_button_share_sheet&igsh=MW9vcW51cXJkdDJpbQ=="><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Campus Connect. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/bookmark.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Annual Tech Fest 2024",
+      "date": "2024-12-15",
+      "time": "09:00 AM",
+      "venue": "Main Auditorium",
+      "category": "technical",
+      "description": "A one-day technical festival featuring coding competitions, robotics showcases, and an innovation exhibition. Students can demonstrate their technical skills.",
+      "status": "upcoming",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=300&fit=crop",
+      "organizer": "Computer Science Department"
+    },
+    {
+      "id": 2,
+      "name": "Cultural Night - Rangarang",
+      "date": "2024-11-28",
+      "time": "06:00 PM",
+      "venue": "College Ground",
+      "category": "cultural",
+      "description": "A mix of traditional and modern performances. There will be dance, music, drama, and poetry competitions. The biggest cultural event of the year.",
+      "status": "upcoming",
+      "image": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=500&h=300&fit=crop",
+      "organizer": "Cultural Committee"
+    },
+    {
+      "id": 3,
+      "name": "Inter-College Sports Meet",
+      "date": "2024-12-05",
+      "time": "07:00 AM",
+      "venue": "Sports Complex",
+      "category": "sports",
+      "description": "Competitions in cricket, football, basketball, badminton, and athletics. Teams from different colleges will participate.",
+      "status": "upcoming",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=300&fit=crop",
+      "organizer": "Sports Department"
+    },
+    {
+      "id": 4,
+      "name": "Departmental Seminar - AI in Healthcare",
+      "date": "2024-11-25",
+      "time": "02:00 PM",
+      "venue": "Seminar Hall A",
+      "category": "departmental",
+      "description": "A seminar focused on the applications of Artificial Intelligence in Healthcare. Features lectures from industry experts and interactive sessions.",
+      "status": "upcoming",
+      "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&h=300&fit=crop",
+      "organizer": "IT Department"
+    },
+    {
+      "id": 5,
+      "name": "Freshers Welcome Party",
+      "date": "2024-09-15",
+      "time": "05:00 PM",
+      "venue": "Main Hall",
+      "category": "cultural",
+      "description": "A welcome party for new students, featuring cultural programs, games, and interaction sessions to foster bonding between seniors and juniors.",
+      "status": "past",
+      "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500&h=300&fit=crop",
+      "organizer": "Student Council"
+    },
+    {
+      "id": 6,
+      "name": "Coding Bootcamp",
+      "date": "2024-10-20",
+      "time": "10:00 AM",
+      "venue": "Computer Lab",
+      "category": "technical",
+      "description": "A 3-day intensive coding bootcamp covering tracks like web development, mobile apps, and competitive programming.",
+      "status": "past",
+      "image": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=500&h=300&fit=crop",
+      "organizer": "Coding Club"
+    },
+    {
+      "id": 7,
+      "name": "Science Exhibition",
+      "date": "2024-11-30",
+      "time": "11:00 AM",
+      "venue": "Science Block",
+      "category": "academic",
+      "description": "An exhibition of innovative science projects by students, covering topics in Physics, Chemistry, Biology, and Environmental Science.",
+      "status": "ongoing",
+      "image": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=500&h=300&fit=crop",
+      "organizer": "Science Department"
+    },
+    {
+      "id": 8,
+      "name": "Annual Function - Pratibha",
+      "date": "2024-12-20",
+      "time": "04:00 PM",
+      "venue": "Main Auditorium",
+      "category": "cultural",
+      "description": "The college's biggest annual function, including an awards ceremony, cultural performances, and a speech by the chief guest.",
+      "status": "upcoming",
+      "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&h=300&fit=crop",
+      "organizer": "Management Committee"
+    }
+  ]
+}
+

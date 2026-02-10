@@ -1,0 +1,85 @@
+{
+  "gallery": [
+    {
+      "id": 1,
+      "title": "Annual Tech Fest 2023",
+      "year": "2023",
+      "category": "technical",
+      "event_name": "TechnoVision 2023",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&h=300&fit=crop",
+          "caption": "Coding competition in progress"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop",
+          "caption": "Robotics showcase"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
+          "caption": "Innovation exhibition"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Cultural Night 2023",
+      "year": "2023", 
+      "category": "cultural",
+      "event_name": "Rangarang 2023",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=400&h=300&fit=crop",
+          "caption": "Traditional dance performance"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=300&fit=crop",
+          "caption": "Music competition"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&h=300&fit=crop",
+          "caption": "Drama performance"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Sports Meet 2023",
+      "year": "2023",
+      "category": "sports",
+      "event_name": "Athletic Championship",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop",
+          "caption": "Cricket match finale"
+        },
+     
+        {
+          "url": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400&h=300&fit=crop",
+          "caption": "Athletics track events"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Fresher's Welcome 2024",
+      "year": "2024",
+      "category": "cultural", 
+      "event_name": "Welcome Party",
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=300&fit=crop",
+          "caption": "Welcome ceremony"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=400&h=300&fit=crop",
+          "caption": "Interactive games"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=300&fit=crop",
+          "caption": "Group photo session"
+        }
+      ]
+    }
+  ]
+}

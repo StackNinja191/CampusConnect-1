@@ -1,0 +1,8 @@
+{
+  "upcoming_events": [
+    { "id": 1, "event": "Orientation Week starts Sept 20" },
+    { "id": 2, "event": "Hackathon: Sept 25" },
+    { "id": 3, "event": "Tech Conference: Oct 15" },
+    { "id": 4, "event": "Cultural Fest: Nov 10" }
+  ]
+}

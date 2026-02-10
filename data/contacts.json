@@ -1,0 +1,61 @@
+{
+  "coordinators": [
+    {
+      "id": 1,
+      "name": "Dr. Ramiz Khan",
+      "position": "Head of Department - Computer Science",
+      "email": "rajesh.kumar@college.edu",
+      "phone": "+92 300 1234567", 
+      "office": "Room 201, CS Block",
+      "specialization": "Technical Events"
+    },
+    {
+      "id": 2,
+      "name": "Prof. Priya Sharma",
+      "position": "Cultural Committee Head",
+      "email": "priya.sharma@college.edu",
+      "phone": "+92 33534443", 
+      "office": "Room 105, Admin Block",
+      "specialization": "Cultural Programs"
+    },
+    {
+      "id": 3,
+      "name": "Mr. Amir Saqib",
+      "position": "Sports Coordinator",
+      "email": "amit.singh@college.edu",
+      "phone": "+92 54357653", 
+      "office": "Sports Complex Office",
+      "specialization": "Sports Events"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Neha Khan",
+      "position": "Academic Affairs Coordinator",
+      "email": "neha.gupta@college.edu",
+      "phone": "+92 38299733", 
+      "office": "Room 301, Academic Block",
+      "specialization": "Academic Events & Seminars"
+    },
+    {
+      "id": 5,
+      "name": "Ms. Sana Asif",
+      "position": "Student Council Advisor",
+      "email": "sneha.patel@college.edu",
+      "phone": "+92 372982312", 
+      "office": "Room 15, Student Center",
+      "specialization": "Student Activities"
+    }
+  ],
+  "college_info": {
+    "name": "Campus Connect",
+    "address": "Aptech Clifton (Glass Tower) Location E‑3, 2nd Floor, Glass Tower, Near Teen Talwar, Khayaban‑e‑Iqbal, Clifton, Karachi", 
+    "main_phone": "+92 42231432", 
+    "email": "info@nitm.edu.pk", 
+    "website": "www.nitm.edu.pk", 
+    "established": "1995",
+    "map_coordinates": {
+      "latitude": 31.5204, 
+      "longitude": 74.3587 
+    }
+  }
+}
